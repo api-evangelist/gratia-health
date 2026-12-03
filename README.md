@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gratia Health provides a workforce activation platform for healthcare organizations, using gamified engagement, real‑time recognition, and data‑driven insights to improve staff retention, patient care outcomes, and operational efficiency. The solution offers mobile web‑based games, leaderboards, and analytics that help hospitals and health systems boost caregiver satisfaction and reduce turnover costs.
+Gratia Health provides a workforce activation platform for hospitals that uses real‑time recognition, gamified challenges, and peer connections to engage frontline caregivers. The mobile web‑based app aims to improve nurse retention, protocol recall, and patient experience by fostering a culture of visible appreciation and competition on the care floor.
 
-**Areas:** Workforce Activation · Nurse Recognition · Healthcare Engagement
+**Areas:** Company · Healthcare · Workforce · Engagement · Platform
 
 ## Gratia Health on APIs.io
 
 Everything profiled for Gratia Health is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gratia-health/](https://apis.io/providers/gratia-health/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Gratia Health API](https://apis.io/apis/gratia-health/gratia-health-api/) — Gratia Health provides a workforce activation platform for hospitals, but no public machine‑readable API contract was found.
 
 ### Published properties
 
@@ -87,22 +91,25 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.gratiahealth.com)
+- [Getting started](https://www.gratiahealth.com/book-a-call)
 - [Support](https://www.gratiahealth.com/support)
 - [Blog](https://www.gratiahealth.com/blog/nurses-week-honoring-those-who-make-healthcare-work)
+- [Terms of service](https://www.gratiahealth.com/legal/website-terms-of-service)
+- [Privacy policy](https://www.gratiahealth.com/legal/website-privacy-policy)
 - [GitHub](https://github.com/gratiahealth)
 
 ## API Evangelist rating
 
-**Kin Score 6.6** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 15.1** — emerging · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
+| Discoverability | 53.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 7.1 |
-| Access clarity | 10.6 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 27.7 |
 
 **Agent readiness 17.1** — agent-aware
 
@@ -135,7 +142,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 4.7** — Health
+**Regulatory alignment 10.9** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gratia-health/](https://apis.io/providers/gratia-health/).
 
